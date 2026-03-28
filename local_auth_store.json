@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "name": "Piyush Maurya",
+      "email": "piyushmaurya375@gmail.com",
+      "password_hash": "3630fa36c8e33d74bd9450074f3033f555452f83a84bdfed8ef7e8a2277072f1",
+      "salt": "f9ac3a7637548fb59f99864cccae27f0",
+      "created_at": "2026-03-27T12:06:06.400327",
+      "last_login": "2026-03-27T13:59:48.520624"
+    },
+    {
+      "name": "PIYUSH MAURYA",
+      "email": "piyushmaurya132@gmail.com",
+      "password_hash": "6947f283d0145433c6cf3fb5fc9a6b3a4f118b5d2437dcc7261aa39c86eba708",
+      "salt": "7d93aacbb79d064a867b708fb61c2eff",
+      "created_at": "2026-03-28T17:07:38.060094",
+      "last_login": null
+    }
+  ],
+  "sessions": [
+    {
+      "token": "XJZRDyiAsjUNPDNuBO5yraQNhcxRbqHKaxAOMNE92qk",
+      "email": "piyushmaurya375@gmail.com",
+      "created_at": "2026-03-27T12:06:41.784894",
+      "expires_at": "2026-03-28T12:06:41.781462"
+    }
+  ]
+}
